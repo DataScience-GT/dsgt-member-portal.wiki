@@ -16,3 +16,5 @@ Manages all of the different teams within DSGT. Provides a way for members to co
 | ----------- | ---- | --------- | ----------- |
 | `team_id` | integer | auto_increment |
 | `name` | string |
+| `description` | string |
+| `members` | number[] |
