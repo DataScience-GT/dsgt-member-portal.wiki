@@ -8,7 +8,9 @@
     "exclude": [],
     "order": [
       "Home.md",
-      "Database Schema.md"
+      "Database-Schema.md",
+      "API-Requests.md",
+      "API-Requests~api.md"
     ]
   },
   "separator": "~",
