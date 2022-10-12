@@ -1,3 +1,4 @@
+## /model/getEvents
 # Description
 Gets a list of events.
 # Inputs
@@ -8,3 +9,8 @@ Gets a list of events.
 # Returns
 Events ordered by their descriptions.
 await db("event").select("*").orderBy(order_by, "desc");
+## /model/createEvent
+# Description
+Creates an event and stores it.
+# Inputs
+* @param {Event} e (mandatory) The Event object being created
