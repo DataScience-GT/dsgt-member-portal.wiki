@@ -8,7 +8,7 @@ Gets a list of events.
 * @param {boolean} continuous (optional) tells method to get events that will always be active
 ## Returns
 Events ordered by their descriptions.
-await db("event").select("*").orderBy(order_by, "desc");
+`await db("event").select("*").orderBy(order_by, "desc");`
 # /model/createEvent
 ## Description
 Creates an event and stores it.
